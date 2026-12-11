@@ -3,3 +3,17 @@
 __pycache__
 .anvil-data
 /.anvil/
+.opencode/
+agents.md
+opencode.json
+graphify-out/
+.env
+.env.*
+credentials*
+.pytest_cache/
+.venv/
+.gbrain/
+.gstack/
+
+# Archive folders stay on the PC only
+archive/
