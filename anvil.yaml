@@ -3,6 +3,9 @@ dependencies:
 - dep_id: dep_rwr9vb66u5fpde
   resolution_hints: {app_id: UGGJBAZUZ74XZ7VU, name: m3-custom-theme, package_name: m3}
   version: {branch: master}
+- dep_id: dep_ldnswtcscj6bff
+  resolution_hints: {app_id: 3PIDO5P3H4VPEMPL, name: routing, package_name: routing}
+  version: {version_tag: v0.7.0}
 name: mb-3-cs-app2
 package_name: mb_3_cs_app2
 runtime_options:
